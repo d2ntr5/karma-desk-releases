@@ -2,6 +2,28 @@
     "Assets":  [
                    {
                        "PackageId":  "KarmaDesk",
+                       "Version":  "0.2.1",
+                       "Type":  "Delta",
+                       "FileName":  "KarmaDesk-0.2.1-delta.nupkg",
+                       "SHA1":  "DA2982D578FB60A935D3DC379036D1D5B94151F2",
+                       "SHA256":  "2504D8399B1EF444F868514D60B83DDD7670B164DB6C49DCBA7493E57052D457",
+                       "Size":  125094,
+                       "NotesMarkdown":  "- 업데이트 받는 곳이 공개 저장소 `karma-desk-releases`로 바뀌었습니다(앱마다 공개 저장소 하나). 예전 주소도 GitHub이 새 주소로 넘겨 주므로 0.2.0에서도 그대로 업데이트됩니다.",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e업데이트 받는 곳이 공개 저장소 \u003ccode\u003ekarma-desk-releases\u003c/code\u003e로 바뀌었습니다(앱마다 공개 저장소 하나). 예전 주소도 GitHub이 새 주소로 넘겨 주므로 0.2.0에서도 그대로 업데이트됩니다.\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "KarmaDesk",
+                       "Version":  "0.2.1",
+                       "Type":  "Full",
+                       "FileName":  "KarmaDesk-0.2.1-full.nupkg",
+                       "SHA1":  "CABB8581807FB0A1C1F1697EA9134EF655A5051F",
+                       "SHA256":  "2B64152F6EEDF1783C5F220A33D7A22DECB8D4BF9238346A45DA77EBC5BC046B",
+                       "Size":  73703194,
+                       "NotesMarkdown":  "- 업데이트 받는 곳이 공개 저장소 `karma-desk-releases`로 바뀌었습니다(앱마다 공개 저장소 하나). 예전 주소도 GitHub이 새 주소로 넘겨 주므로 0.2.0에서도 그대로 업데이트됩니다.",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e업데이트 받는 곳이 공개 저장소 \u003ccode\u003ekarma-desk-releases\u003c/code\u003e로 바뀌었습니다(앱마다 공개 저장소 하나). 예전 주소도 GitHub이 새 주소로 넘겨 주므로 0.2.0에서도 그대로 업데이트됩니다.\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "KarmaDesk",
                        "Version":  "0.2.0",
                        "Type":  "Full",
                        "FileName":  "KarmaDesk-0.2.0-full.nupkg",
